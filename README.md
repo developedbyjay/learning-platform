@@ -1,38 +1,33 @@
-# sv
+# Learning Platform
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+A course builder made with SvelteKit. Teachers create a course, then fill it in from one page: title, description, image, category, price, attachments and chapters.
 
-## Creating a project
+**Status:** in progress. The teacher side works. The student side and the course list are not built yet.
 
-If you're seeing this, you've probably already done this step. Congrats!
+## Features
 
-```bash
-# create a new project in the current directory
-npx sv create
+- Register, log in and log out, with every other page protected
+- Create a course and edit each part in its own small form
+- Upload a course image and attachments
+- Add chapters and drag them into order (the order is not saved yet)
+- Form validation in the browser and on the server
+- Sidebar that turns into a mobile menu on small screens
 
-# create a new project in my-app
-npx sv create my-app
-```
+## Tech stack
 
-## Developing
+SvelteKit 2, Svelte 5, TypeScript, Tailwind CSS, shadcn-svelte, Superforms, Zod, PocketBase
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+## Run it locally
 
-```bash
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
-
-## Building
-
-To create a production version of your app:
+You need Node.js 20+, pnpm and [PocketBase](https://pocketbase.io/docs/) running at `http://127.0.0.1:8090`, with these collections: `users`, `courses`, `categories`, `chapters` and `attachments`.
 
 ```bash
-npm run build
+git clone https://github.com/developedbyjay/learning-platform.git
+cd learning-platform
+pnpm install
+pnpm dev
 ```
 
-You can preview the production build with `npm run preview`.
+## Author
 
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
+Okegbemi Joshua · [GitHub](https://github.com/developedbyjay) · [LinkedIn](https://www.linkedin.com/in/okegbemi-joshua-8225a221a/)

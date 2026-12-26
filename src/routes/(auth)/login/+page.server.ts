@@ -4,19 +4,9 @@ import type { ClientResponseError } from 'pocketbase';
 import { message, superValidate } from 'sveltekit-superforms';
 import { zod } from 'sveltekit-superforms/adapters';
 
-interface Login {
-	email: string;
-	password: string;
-}
-
-const login: Login = {
-	email: 'okegbemijoshua7@gmail.com',
-	password: 'developed@1'
-};
-
 export const load = async () => {
 	return {
-		form: await superValidate(login, zod(loginSchema))
+		form: await superValidate(zod(loginSchema))
 	};
 };
 
